@@ -4,12 +4,13 @@ A professional, modern documentation website for FinDesktop - built with React, 
 
 ## 🚀 Features
 
-- **Clean, Modern Design**: Professional fintech aesthetic with a dark navy color scheme
+- **Interactive Workspace Preview**: Draggable, dockable windows with channel linking and saved layouts on the home page
+- **Light and Dark Themes**: Follows the system preference, with a remembered manual toggle
+- **Full-Text Search**: Press `Ctrl K` / `⌘K` (or `/`) to jump to any documentation section
 - **Fully Responsive**: Optimized for desktop, tablet, and mobile devices
 - **Plain CSS**: No frameworks - uses CSS variables and BEM methodology
-- **Complete Documentation**: 8 comprehensive pages covering all aspects of FinDesktop
-- **Interactive Navigation**: Responsive header with mobile hamburger menu
-- **SEO Friendly**: Semantic HTML structure
+- **Complete Documentation**: 8 comprehensive pages with sidebar, page outline and previous/next links
+- **Deep Links**: The build emits `404.html` so direct links work on GitHub Pages
 
 ## 🛠️ Development
 

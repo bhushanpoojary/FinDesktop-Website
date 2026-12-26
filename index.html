@@ -22,7 +22,22 @@
     <link rel="apple-touch-icon" href="/favicon.png" />
     
     <!-- Theme Color -->
-    <meta name="theme-color" content="#1e40af" />
+    <meta name="theme-color" content="#060a13" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+
+    <!-- Apply the saved or system theme before first paint -->
+    <script>
+      (function () {
+        var saved = null;
+        try { saved = localStorage.getItem('fd-theme'); } catch (e) {}
+        document.documentElement.dataset.theme =
+          saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      })();
+    </script>
     
     <!-- Open Graph / Facebook Meta Tags -->
     <meta property="og:type" content="website" />

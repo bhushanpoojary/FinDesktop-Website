@@ -1,6 +1,5 @@
-import { useState } from 'react';
-import './FaqPage.css';
 import '../styles/docs-pages.css';
+import './FaqPage.css';
 import CodeBlock from '../components/CodeBlock';
 
 interface FaqItemProps {
@@ -9,19 +8,12 @@ interface FaqItemProps {
   defaultOpen?: boolean;
 }
 
-const FaqItem = ({ question, answer, defaultOpen = false }: FaqItemProps) => {
-  const [isOpen, setIsOpen] = useState(defaultOpen);
-
-  return (
-    <div className="faq-item">
-      <div className="faq-item__question" onClick={() => setIsOpen(!isOpen)}>
-        <span>{question}</span>
-        <span className="faq-item__toggle">{isOpen ? '−' : '+'}</span>
-      </div>
-      {isOpen && <div className="faq-item__answer">{answer}</div>}
-    </div>
-  );
-};
+const FaqItem = ({ question, answer, defaultOpen = false }: FaqItemProps) => (
+  <details className="faq-item" open={defaultOpen}>
+    <summary className="faq-item__question">{question}</summary>
+    <div className="faq-item__answer">{answer}</div>
+  </details>
+);
 
 const FaqPage = () => {
   return (

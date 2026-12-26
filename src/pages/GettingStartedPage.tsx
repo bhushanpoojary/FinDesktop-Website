@@ -35,7 +35,7 @@ git --version`}
             <p>Clone the FinDesktop repository to your local machine:</p>
             <CodeBlock 
               code={`git clone https://github.com/bhushanpoojary/fin-desktop.git
-cd findesktop`}
+cd fin-desktop`}
               language="bash"
             />
           </div>

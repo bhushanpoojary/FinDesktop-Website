@@ -8,7 +8,6 @@ import ExtensibilityPage from './pages/ExtensibilityPage';
 import HowTosPage from './pages/HowTosPage';
 import ApiReferencePage from './pages/ApiReferencePage';
 import FaqPage from './pages/FaqPage';
-import './App.css';
 
 function App() {
   return (
