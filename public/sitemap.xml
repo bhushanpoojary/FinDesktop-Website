@@ -7,39 +7,45 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://findesktop.com/docs/getting-started</loc>
-    <lastmod>2025-12-08</lastmod>
+    <loc>https://findesktop.com/getting-started</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://findesktop.com/docs/core-concepts</loc>
-    <lastmod>2025-12-08</lastmod>
+    <loc>https://findesktop.com/core-concepts</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://findesktop.com/docs/configuration</loc>
-    <lastmod>2025-12-08</lastmod>
+    <loc>https://findesktop.com/configuration</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://findesktop.com/docs/api-reference</loc>
-    <lastmod>2025-12-08</lastmod>
+    <loc>https://findesktop.com/extensibility</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://findesktop.com/docs/faq</loc>
-    <lastmod>2025-12-08</lastmod>
+    <loc>https://findesktop.com/how-tos</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://findesktop.com/docs/contact</loc>
-    <lastmod>2025-12-08</lastmod>
+    <loc>https://findesktop.com/api-reference</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://findesktop.com/faq</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>

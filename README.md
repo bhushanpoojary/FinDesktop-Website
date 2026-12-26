@@ -10,7 +10,7 @@ A professional, modern documentation website for FinDesktop - built with React, 
 - **Fully Responsive**: Optimized for desktop, tablet, and mobile devices
 - **Plain CSS**: No frameworks - uses CSS variables and BEM methodology
 - **Complete Documentation**: 8 comprehensive pages with sidebar, page outline and previous/next links
-- **Deep Links**: The build emits `404.html` so direct links work on GitHub Pages
+- **Deep Links**: The build emits an HTML file per docs route (with its own title and canonical URL) plus `404.html`. When adding a page, list it in `src/nav.ts` and `public/sitemap.xml`
 
 ## 🛠️ Development
 
